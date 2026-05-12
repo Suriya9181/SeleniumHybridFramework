@@ -347,7 +347,7 @@ Building this framework from scratch — not from a tutorial, but through delibe
 **Suriya** — QA Automation Engineer 
 Passionate about building robust, scalable test automation frameworks and bridging the gap between development and quality assurance.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connnect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suriya-qa/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suriya-qa/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suriya9181)
 
 ---
