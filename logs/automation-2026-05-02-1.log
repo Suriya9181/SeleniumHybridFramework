@@ -1,0 +1,384 @@
+2026-05-02 17:01:11 [main] INFO  com.framework.listeners.TestListener - ====== TEST SUITE STARTED: Login Tests ======
+2026-05-02 17:01:11 [main] INFO  com.framework.utils.ConfigReader - config.properties loaded successfully from: src/test/resources/config.properties
+2026-05-02 17:01:11 [main] ERROR com.framework.utils.ConfigReader - Property 'extent.report.dir' not found or empty in config.properties
+2026-05-02 17:05:36 [main] INFO  com.framework.listeners.TestListener - ====== TEST SUITE STARTED: Login Tests ======
+2026-05-02 17:05:36 [main] INFO  com.framework.utils.ConfigReader - config.properties loaded successfully from: src/test/resources/config.properties
+2026-05-02 17:05:36 [main] DEBUG com.framework.utils.ConfigReader - Config read → extent.report.dir = logs/
+2026-05-02 17:05:37 [main] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:05:37 [main] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:05:37 [main] INFO  com.framework.utils.ExtentReportManager - ExtentReports initialized. Report will be saved at: logs/ExtentReport.html
+2026-05-02 17:05:37 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:05:37 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:05:37 [TestNG-test-Login Tests-2] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:05:37 [TestNG-test-Login Tests-3] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:05:37 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:05:37 [TestNG-test-Login Tests-1] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:05:45 [TestNG-test-Login Tests-2] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:05:46 [TestNG-test-Login Tests-3] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:05:48 [TestNG-test-Login Tests-1] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:05:48 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:05:48 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:05:49 [TestNG-test-Login Tests-2] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:05:49 [TestNG-test-Login Tests-2] INFO  com.framework.listeners.TestListener - ------ TEST STARTED: invalidLoginTest ------
+2026-05-02 17:05:49 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.ExtentReportManager - ExtentTest created for: invalidLoginTest
+2026-05-02 17:05:49 [TestNG-test-Login Tests-2] INFO  com.tests.LoginTest - === TEST: invalidLoginTest ===
+2026-05-02 17:05:49 [TestNG-test-Login Tests-2] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:05:49 [TestNG-test-Login Tests-2] INFO  com.framework.pages.LoginPage - Performing login expecting failure with username: wrong_user
+2026-05-02 17:05:49 [TestNG-test-Login Tests-2] DEBUG com.framework.pages.LoginPage - Entering username: wrong_user
+2026-05-02 17:05:49 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.ConfigReader - Config read → explicit.wait = 10
+2026-05-02 17:05:49 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:05:51 [TestNG-test-Login Tests-3] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:05:51 [TestNG-test-Login Tests-3] INFO  com.framework.listeners.TestListener - ------ TEST STARTED: emptyLoginTest ------
+2026-05-02 17:05:51 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.ExtentReportManager - ExtentTest created for: emptyLoginTest
+2026-05-02 17:05:51 [TestNG-test-Login Tests-3] INFO  com.tests.LoginTest - === TEST: emptyLoginTest ===
+2026-05-02 17:05:51 [TestNG-test-Login Tests-3] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:05:51 [TestNG-test-Login Tests-3] INFO  com.framework.pages.LoginPage - Performing login expecting failure with username: 
+2026-05-02 17:05:51 [TestNG-test-Login Tests-3] DEBUG com.framework.pages.LoginPage - Entering username: 
+2026-05-02 17:05:51 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:05:51 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:05:51 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:05:51 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] INFO  com.framework.listeners.TestListener - ------ TEST STARTED: validLoginTest ------
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ExtentReportManager - ExtentTest created for: validLoginTest
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] INFO  com.tests.LoginTest - === TEST: validLoginTest ===
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ConfigReader - Config read → standard.user = standard_user
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ConfigReader - Config read → secret.sauce = secret_sauce
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] INFO  com.framework.pages.LoginPage - Performing login with username: standard_user
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.LoginPage - Entering username: standard_user
+2026-05-02 17:05:52 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:05:52 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:05:52 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:05:52 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:05:52 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:05:52 [TestNG-test-Login Tests-2] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:05:52 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:05:52 [TestNG-test-Login Tests-3] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:05:52 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:05:52 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:05:52 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:05:52 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:05:52 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:05:52 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:05:52 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] DEBUG com.framework.pages.LoginPage - Error message found: Epic sadface: Username is required
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] INFO  com.tests.LoginTest - ✅ emptyLoginTest PASSED — Error message: Epic sadface: Username is required
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] INFO  com.framework.listeners.TestListener - ✅ TEST PASSED: emptyLoginTest
+2026-05-02 17:05:53 [TestNG-test-Login Tests-3] INFO  com.framework.base.BaseTest - Closing browser for thread: 42
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] DEBUG com.framework.pages.LoginPage - Error message found: Epic sadface: Username and password do not match any user in this service
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] INFO  com.tests.LoginTest - ✅ invalidLoginTest PASSED — Error message: Epic sadface: Username and password do not match any user in this service
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] INFO  com.framework.listeners.TestListener - ✅ TEST PASSED: invalidLoginTest
+2026-05-02 17:05:53 [TestNG-test-Login Tests-2] INFO  com.framework.base.BaseTest - Closing browser for thread: 41
+2026-05-02 17:05:53 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:05:53 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:05:53 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] INFO  com.framework.pages.LoginPage - Clicking Login button
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.HomePage - HomePage initialized
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for URL to contain: 'inventory'
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - URL now contains: 'inventory'
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: inventory_container
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: inventory_container
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] INFO  com.framework.pages.HomePage - HomePage isLoaded check — URL: true | Container: true
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: .title
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: .title
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.HomePage - HomePage title: Products
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: .title
+2026-05-02 17:05:54 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: .title
+2026-05-02 17:05:55 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.HomePage - HomePage title: Products
+2026-05-02 17:05:55 [TestNG-test-Login Tests-1] INFO  com.tests.LoginTest - ✅ validLoginTest PASSED — HomePage loaded with title: Products
+2026-05-02 17:05:55 [TestNG-test-Login Tests-1] INFO  com.framework.listeners.TestListener - ✅ TEST PASSED: validLoginTest
+2026-05-02 17:05:55 [TestNG-test-Login Tests-1] INFO  com.framework.base.BaseTest - Closing browser for thread: 40
+2026-05-02 17:05:55 [main] INFO  com.framework.listeners.TestListener - ====== TEST SUITE FINISHED: Login Tests ======
+2026-05-02 17:05:55 [main] INFO  com.framework.listeners.TestListener - Passed: 3 | Failed: 0 | Skipped: 0
+2026-05-02 17:05:55 [main] INFO  com.framework.utils.ExtentReportManager - ExtentReports flushed successfully.
+2026-05-02 17:17:14 [main] INFO  com.framework.utils.ConfigReader - config.properties loaded successfully from: src/test/resources/config.properties
+2026-05-02 17:17:14 [main] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:17:14 [main] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:17:14 [main] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:17:16 [main] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:17:18 [main] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:17:18 [main] INFO  com.tests.LoginTest - === TEST: emptyLoginTest ===
+2026-05-02 17:17:18 [main] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:17:18 [main] INFO  com.framework.pages.LoginPage - Performing login expecting failure with username: locked_out_user
+2026-05-02 17:17:18 [main] DEBUG com.framework.pages.LoginPage - Entering username: locked_out_user
+2026-05-02 17:17:18 [main] DEBUG com.framework.utils.ConfigReader - Config read → explicit.wait = 10
+2026-05-02 17:17:18 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:17:18 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:17:18 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:17:18 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:17:18 [main] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:17:18 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:17:18 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:17:18 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:17:18 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:17:19 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:17:19 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:17:19 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:17:19 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:17:19 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:17:19 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:17:19 [main] DEBUG com.framework.pages.LoginPage - Error message found: Epic sadface: Sorry, this user has been locked out.
+2026-05-02 17:17:19 [main] INFO  com.framework.base.BaseTest - Closing browser for thread: 1
+2026-05-02 17:19:23 [main] INFO  com.framework.utils.ConfigReader - config.properties loaded successfully from: src/test/resources/config.properties
+2026-05-02 17:19:23 [main] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:19:23 [main] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:19:24 [main] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:19:25 [main] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:19:26 [main] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:19:26 [main] INFO  com.tests.LoginTest - === TEST: validLoginTest ===
+2026-05-02 17:19:26 [main] DEBUG com.framework.utils.ConfigReader - Config read → standard.user = standard_user
+2026-05-02 17:19:26 [main] DEBUG com.framework.utils.ConfigReader - Config read → secret.sauce = secret_sauce
+2026-05-02 17:19:26 [main] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:19:26 [main] INFO  com.framework.pages.LoginPage - Performing login with username: standard_user
+2026-05-02 17:19:26 [main] DEBUG com.framework.pages.LoginPage - Entering username: standard_user
+2026-05-02 17:19:26 [main] DEBUG com.framework.utils.ConfigReader - Config read → explicit.wait = 10
+2026-05-02 17:19:26 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:19:26 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:19:26 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:19:26 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:19:26 [main] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:19:26 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:19:27 [main] INFO  com.framework.pages.LoginPage - Clicking Login button
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:19:27 [main] DEBUG com.framework.pages.HomePage - HomePage initialized
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Waiting for URL to contain: 'inventory'
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - URL now contains: 'inventory'
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: inventory_container
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: inventory_container
+2026-05-02 17:19:27 [main] INFO  com.framework.pages.HomePage - HomePage isLoaded check — URL: true | Container: true
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: .title
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: .title
+2026-05-02 17:19:27 [main] DEBUG com.framework.pages.HomePage - HomePage title: Products
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: .title
+2026-05-02 17:19:27 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: .title
+2026-05-02 17:19:27 [main] DEBUG com.framework.pages.HomePage - HomePage title: Products
+2026-05-02 17:19:27 [main] INFO  com.tests.LoginTest - ✅ validLoginTest PASSED — HomePage loaded with title: Products
+2026-05-02 17:19:27 [main] INFO  com.framework.base.BaseTest - Closing browser for thread: 1
+2026-05-02 17:19:56 [main] INFO  com.framework.utils.ConfigReader - config.properties loaded successfully from: src/test/resources/config.properties
+2026-05-02 17:19:56 [main] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:19:56 [main] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:19:56 [main] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:19:57 [main] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:19:59 [main] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:19:59 [main] INFO  com.tests.LoginTest - === TEST: emptyLoginTest ===
+2026-05-02 17:19:59 [main] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:19:59 [main] INFO  com.framework.pages.LoginPage - Performing login expecting failure with username: locked_out_user
+2026-05-02 17:19:59 [main] DEBUG com.framework.pages.LoginPage - Entering username: locked_out_user
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.ConfigReader - Config read → explicit.wait = 10
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:19:59 [main] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:19:59 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:19:59 [main] DEBUG com.framework.pages.LoginPage - Error message found: Epic sadface: Sorry, this user has been locked out.
+2026-05-02 17:19:59 [main] INFO  com.framework.base.BaseTest - Closing browser for thread: 1
+2026-05-02 17:20:00 [main] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:20:00 [main] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:20:00 [main] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:20:01 [main] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:20:02 [main] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:20:02 [main] INFO  com.tests.LoginTest - === TEST: invalidLoginTest ===
+2026-05-02 17:20:02 [main] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:20:02 [main] INFO  com.framework.pages.LoginPage - Performing login expecting failure with username: wrong_user
+2026-05-02 17:20:02 [main] DEBUG com.framework.pages.LoginPage - Entering username: wrong_user
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:20:02 [main] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:20:02 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:20:02 [main] DEBUG com.framework.pages.LoginPage - Error message found: Epic sadface: Username and password do not match any user in this service
+2026-05-02 17:20:02 [main] INFO  com.tests.LoginTest - ✅ invalidLoginTest PASSED — Error message: Epic sadface: Username and password do not match any user in this service
+2026-05-02 17:20:02 [main] INFO  com.framework.base.BaseTest - Closing browser for thread: 1
+2026-05-02 17:20:03 [main] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:20:03 [main] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:20:03 [main] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:20:04 [main] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:20:05 [main] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:20:05 [main] INFO  com.tests.LoginTest - === TEST: validLoginTest ===
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.ConfigReader - Config read → standard.user = standard_user
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.ConfigReader - Config read → secret.sauce = secret_sauce
+2026-05-02 17:20:05 [main] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:20:05 [main] INFO  com.framework.pages.LoginPage - Performing login with username: standard_user
+2026-05-02 17:20:05 [main] DEBUG com.framework.pages.LoginPage - Entering username: standard_user
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:20:05 [main] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:20:05 [main] INFO  com.framework.pages.LoginPage - Clicking Login button
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:20:05 [main] DEBUG com.framework.pages.HomePage - HomePage initialized
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Waiting for URL to contain: 'inventory'
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - URL now contains: 'inventory'
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: inventory_container
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: inventory_container
+2026-05-02 17:20:05 [main] INFO  com.framework.pages.HomePage - HomePage isLoaded check — URL: true | Container: true
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: .title
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: .title
+2026-05-02 17:20:05 [main] DEBUG com.framework.pages.HomePage - HomePage title: Products
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: .title
+2026-05-02 17:20:05 [main] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: .title
+2026-05-02 17:20:05 [main] DEBUG com.framework.pages.HomePage - HomePage title: Products
+2026-05-02 17:20:05 [main] INFO  com.tests.LoginTest - ✅ validLoginTest PASSED — HomePage loaded with title: Products
+2026-05-02 17:20:05 [main] INFO  com.framework.base.BaseTest - Closing browser for thread: 1
+2026-05-02 17:27:41 [main] INFO  com.framework.listeners.TestListener - ====== TEST SUITE STARTED: Login Tests ======
+2026-05-02 17:27:41 [main] INFO  com.framework.utils.ConfigReader - config.properties loaded successfully from: src/test/resources/config.properties
+2026-05-02 17:27:41 [main] DEBUG com.framework.utils.ConfigReader - Config read → extent.report.dir = logs/
+2026-05-02 17:27:41 [main] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:27:41 [main] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:27:41 [main] INFO  com.framework.utils.ExtentReportManager - ExtentReports initialized. Report will be saved at: logs/ExtentReport.html
+2026-05-02 17:27:41 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:27:41 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:27:41 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ConfigReader - Config read → browser = chrome
+2026-05-02 17:27:41 [TestNG-test-Login Tests-3] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:27:41 [TestNG-test-Login Tests-2] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:27:41 [TestNG-test-Login Tests-1] INFO  com.framework.base.BaseTest - Initializing browser: chrome
+2026-05-02 17:27:42 [TestNG-test-Login Tests-1] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:27:42 [TestNG-test-Login Tests-2] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:27:42 [TestNG-test-Login Tests-3] INFO  com.framework.base.BaseTest - ChromeDriver initialized via WebDriverManager
+2026-05-02 17:27:44 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:27:45 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:27:45 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.ConfigReader - Config read → base.url = https://www.saucedemo.com
+2026-05-02 17:27:45 [TestNG-test-Login Tests-2] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:27:45 [TestNG-test-Login Tests-2] INFO  com.framework.listeners.TestListener - ------ TEST STARTED: invalidLoginTest ------
+2026-05-02 17:27:45 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.ExtentReportManager - ExtentTest created for: invalidLoginTest
+2026-05-02 17:27:45 [TestNG-test-Login Tests-2] INFO  com.tests.LoginTest - === TEST: invalidLoginTest ===
+2026-05-02 17:27:45 [TestNG-test-Login Tests-2] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:27:45 [TestNG-test-Login Tests-2] INFO  com.framework.pages.LoginPage - Performing login expecting failure with username: wrong_user
+2026-05-02 17:27:45 [TestNG-test-Login Tests-2] DEBUG com.framework.pages.LoginPage - Entering username: wrong_user
+2026-05-02 17:27:45 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.ConfigReader - Config read → explicit.wait = 10
+2026-05-02 17:27:45 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] INFO  com.framework.listeners.TestListener - ------ TEST STARTED: validLoginTest ------
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ExtentReportManager - ExtentTest created for: validLoginTest
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] INFO  com.tests.LoginTest - === TEST: validLoginTest ===
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ConfigReader - Config read → standard.user = standard_user
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.ConfigReader - Config read → secret.sauce = secret_sauce
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] INFO  com.framework.pages.LoginPage - Performing login with username: standard_user
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.LoginPage - Entering username: standard_user
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] INFO  com.framework.base.BaseTest - Navigated to: https://www.saucedemo.com
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] INFO  com.framework.listeners.TestListener - ------ TEST STARTED: emptyLoginTest ------
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.ExtentReportManager - ExtentTest created for: emptyLoginTest
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] INFO  com.tests.LoginTest - === TEST: emptyLoginTest ===
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] DEBUG com.framework.pages.LoginPage - LoginPage initialized
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] INFO  com.framework.pages.LoginPage - Performing login expecting failure with username: locked_out_user
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] DEBUG com.framework.pages.LoginPage - Entering username: locked_out_user
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: user-name
+2026-05-02 17:27:46 [TestNG-test-Login Tests-2] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:27:46 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: user-name
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.pages.LoginPage - Entering password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: password
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] INFO  com.framework.pages.LoginPage - Clicking Login button
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for CLICKABILITY of element: By.id: login-button
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now CLICKABLE: By.id: login-button
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] DEBUG com.framework.pages.LoginPage - Error message found: Epic sadface: Username and password do not match any user in this service
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] INFO  com.tests.LoginTest - ✅ invalidLoginTest PASSED — Error message: Epic sadface: Username and password do not match any user in this service
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] INFO  com.framework.listeners.TestListener - ✅ TEST PASSED: invalidLoginTest
+2026-05-02 17:27:47 [TestNG-test-Login Tests-2] INFO  com.framework.base.BaseTest - Closing browser for thread: 42
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.HomePage - HomePage initialized
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for URL to contain: 'inventory'
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - URL now contains: 'inventory'
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.id: inventory_container
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.id: inventory_container
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] INFO  com.framework.pages.HomePage - HomePage isLoaded check — URL: true | Container: true
+2026-05-02 17:27:47 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: .title
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:27:47 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: [data-test='error']
+2026-05-02 17:27:48 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: .title
+2026-05-02 17:27:48 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: [data-test='error']
+2026-05-02 17:27:48 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.HomePage - HomePage title: Products
+2026-05-02 17:27:48 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Waiting for VISIBILITY of element: By.cssSelector: .title
+2026-05-02 17:27:48 [TestNG-test-Login Tests-3] DEBUG com.framework.pages.LoginPage - Error message found: Epic sadface: Sorry, this user has been locked out.
+2026-05-02 17:27:48 [TestNG-test-Login Tests-3] ERROR com.framework.listeners.TestListener - ❌ TEST FAILED: emptyLoginTest | Reason: FAIL: Unexpected error message for empty login. Actual: Epic sadface: Sorry, this user has been locked out. expected [true] but found [false]
+2026-05-02 17:27:48 [TestNG-test-Login Tests-1] DEBUG com.framework.utils.WaitUtils - Element is now VISIBLE: By.cssSelector: .title
+2026-05-02 17:27:48 [TestNG-test-Login Tests-1] DEBUG com.framework.pages.HomePage - HomePage title: Products
+2026-05-02 17:27:48 [TestNG-test-Login Tests-1] INFO  com.tests.LoginTest - ✅ validLoginTest PASSED — HomePage loaded with title: Products
+2026-05-02 17:27:48 [TestNG-test-Login Tests-1] INFO  com.framework.listeners.TestListener - ✅ TEST PASSED: validLoginTest
+2026-05-02 17:27:48 [TestNG-test-Login Tests-1] INFO  com.framework.base.BaseTest - Closing browser for thread: 41
+2026-05-02 17:27:48 [TestNG-test-Login Tests-3] DEBUG com.framework.utils.ConfigReader - Config read → screenshot.dir = logs/screenshots/
+2026-05-02 17:27:48 [TestNG-test-Login Tests-3] INFO  com.framework.base.BaseTest - Screenshot saved: logs/screenshots/emptyLoginTest_2026-05-02_17-27-48.png
+2026-05-02 17:27:48 [TestNG-test-Login Tests-3] INFO  com.framework.listeners.TestListener - Screenshot attached to report for: emptyLoginTest
+2026-05-02 17:27:48 [TestNG-test-Login Tests-3] INFO  com.framework.base.BaseTest - Closing browser for thread: 43
+2026-05-02 17:27:48 [main] INFO  com.framework.listeners.TestListener - ====== TEST SUITE FINISHED: Login Tests ======
+2026-05-02 17:27:48 [main] INFO  com.framework.listeners.TestListener - Passed: 2 | Failed: 1 | Skipped: 0
+2026-05-02 17:27:49 [main] INFO  com.framework.utils.ExtentReportManager - ExtentReports flushed successfully.

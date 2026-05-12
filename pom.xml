@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- ─────────────────────────────────────────────
+         Project Coordinates
+         ───────────────────────────────────────────── -->
+    <groupId>com.framework</groupId>
+    <artifactId>SeleniumFramework</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <name>Selenium Automation Framework</name>
+    <description>BDD Selenium TestNG Cucumber Automation Framework</description>
+
+    <!-- ─────────────────────────────────────────────
+         Centralized Version Properties
+         ───────────────────────────────────────────── -->
+    <properties>
+        <!-- Java Version -->
+        <java.version>21</java.version>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <!-- Test Framework Versions -->
+        <selenium.version>4.18.1</selenium.version>
+        <testng.version>7.9.0</testng.version>
+        <cucumber.version>7.15.0</cucumber.version>
+
+        <!-- Reporting & Logging Versions -->
+        <extentreports.version>5.1.1</extentreports.version>
+        <log4j.version>2.22.1</log4j.version>
+
+        <!-- Utility Versions -->
+        <commons-io.version>2.15.1</commons-io.version>
+
+        <!-- Plugin Versions -->
+        <surefire.version>3.2.5</surefire.version>
+    </properties>
+
+    <dependencies>
+
+        <!-- ─────────────────────────────────────────────
+             Selenium WebDriver — Core browser automation
+             library for interacting with web elements,
+             navigating pages, and controlling browsers
+             (Chrome, Firefox, Edge, etc.) via WebDriver.
+             ───────────────────────────────────────────── -->
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>${selenium.version}</version>
+        </dependency>
+
+        <!-- ─────────────────────────────────────────────
+             TestNG — Test execution framework that drives
+             the test lifecycle: annotations (@Test,
+             @BeforeClass, etc.), parallel execution,
+             data providers, grouping, and XML-based
+             suite configuration.
+             ───────────────────────────────────────────── -->
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>${testng.version}</version>
+        </dependency>
+
+        <!-- ─────────────────────────────────────────────
+             Cucumber Java — Provides the Gherkin-to-Java
+             glue layer: @Given/@When/@Then step definition
+             annotations, scenario context, hooks
+             (@Before/@After), and the Cucumber runtime
+             for BDD-style test authoring.
+             ───────────────────────────────────────────── -->
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-java</artifactId>
+            <version>${cucumber.version}</version>
+        </dependency>
+
+        <!-- ─────────────────────────────────────────────
+             Cucumber TestNG — Integration bridge that
+             allows Cucumber scenarios to be executed
+             through the TestNG runner, enabling TestNG
+             listeners, reporters, and parallel execution
+             support within Cucumber feature files.
+             ───────────────────────────────────────────── -->
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-testng</artifactId>
+            <version>${cucumber.version}</version>
+        </dependency>
+
+        <!-- ─────────────────────────────────────────────
+             ExtentReports — Rich HTML test reporting
+             library that generates interactive, dashboard-
+             style reports with pass/fail status, logs,
+             screenshots, and timeline views for each
+             test execution.
+             ───────────────────────────────────────────── -->
+        <dependency>
+            <groupId>com.aventstack</groupId>
+            <artifactId>extentreports</artifactId>
+            <version>${extentreports.version}</version>
+        </dependency>
+
+        <!-- ─────────────────────────────────────────────
+             Log4j Core — Implementation module for the
+             Log4j 2 logging framework; handles log
+             routing, appenders (console, file, rolling),
+             and log pattern formatting at runtime.
+             ───────────────────────────────────────────── -->
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-core</artifactId>
+            <version>${log4j.version}</version>
+        </dependency>
+
+        <!-- ─────────────────────────────────────────────
+             Log4j API — Public-facing logging API module
+             that your source code compiles against;
+             provides Logger, LogManager, and logging
+             interfaces, keeping the implementation
+             decoupled from the application code.
+             ───────────────────────────────────────────── -->
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-api</artifactId>
+            <version>${log4j.version}</version>
+        </dependency>
+
+        <!-- ─────────────────────────────────────────────
+             Commons IO — Apache utility library for
+             file and stream operations: reading/writing
+             files, copying directories, comparing file
+             content, and handling I/O resources — useful
+             for managing screenshots, reports, and test
+             data files.
+             ───────────────────────────────────────────── -->
+        <dependency>
+            <groupId>commons-io</groupId>
+            <artifactId>commons-io</artifactId>
+            <version>${commons-io.version}</version>
+        </dependency>
+
+
+        <!-- WebDriverManager: auto-downloads correct browser driver binaries -->
+        <dependency>
+            <groupId>io.github.bonigarcia</groupId>
+            <artifactId>webdrivermanager</artifactId>
+            <version>5.7.0</version>
+        </dependency>
+
+    </dependencies>
+
+    <build>
+        <plugins>
+
+            <!-- ─────────────────────────────────────────────
+                 Maven Surefire Plugin — Executes TestNG (and
+                 JUnit) tests during the Maven 'test' phase.
+                 Configured here to read suite configuration
+                 from testng.xml, enabling full control over
+                 test groups, parallel threads, listeners,
+                 and class inclusions/exclusions.
+                 ───────────────────────────────────────────── -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>${surefire.version}</version>
+                <configuration>
+                    <suiteXmlFiles>
+                        <suiteXmlFile>src/test/resources/testng.xml</suiteXmlFile>
+                    </suiteXmlFiles>
+                </configuration>
+            </plugin>
+
+            <!-- ─────────────────────────────────────────────
+                 Maven Compiler Plugin — Compiles Java source
+                 files using the version specified in
+                 properties, ensuring compatibility with
+                 Java 24 language features and syntax.
+                 ───────────────────────────────────────────── -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.12.1</version>
+                <configuration>
+                    <source>${java.version}</source>
+                    <target>${java.version}</target>
+                    <encoding>${project.build.sourceEncoding}</encoding>
+                </configuration>
+            </plugin>
+
+        </plugins>
+    </build>
+
+</project>
